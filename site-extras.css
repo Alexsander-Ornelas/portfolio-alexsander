@@ -1,0 +1,16 @@
+/* Menu para telas pequenas */
+main{overflow-x:clip}
+.menu-toggle{display:none}
+@media(max-width:800px){
+  .topbar .menu-toggle{display:flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-right:-10px;padding:10px;border:0;background:transparent;cursor:pointer}
+  .menu-toggle i{display:block;width:100%;height:2px;background:var(--text);transition:transform .25s ease,opacity .2s ease}
+  .menu-open .menu-toggle i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .menu-open .menu-toggle i:nth-child(2){opacity:0}
+  .menu-open .menu-toggle i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .menu-toggle:focus-visible{outline:2px solid var(--acid)}
+  .menu-open .topbar{background:#050707}
+  .menu-open .topbar nav{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;max-height:calc(100vh - 75px);overflow-y:auto;padding:6px 22px 18px;background:#050707;border-bottom:1px solid var(--line);box-shadow:0 24px 50px #000a}
+  .menu-open .topbar nav a{padding:17px 0;border-bottom:1px solid var(--line);font-size:13px}
+  .menu-open .topbar nav a:last-child{border-bottom:0}
+  .menu-open .topbar nav a:after{display:none}
+}

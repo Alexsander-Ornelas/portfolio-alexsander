@@ -5,10 +5,27 @@
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <meta
       name="description"
-      content="Portfólio de Alexsander Ornelas, Analista de Dados e Engenheiro de Dados: Power BI, SQL Server, Microsoft Fabric, Databricks e Python."
+      content="Portfólio de Alexsander Ornelas, Analista de Dados, Engenheiro de Dados e DBA. Power BI, SQL Server, Microsoft Fabric, Databricks e Python."
     >
 
-    <title>Alexsander Ornelas | Dados & BI</title>
+    <title>Alexsander Ornelas | Analista de Dados, Engenheiro de Dados e DBA</title>
+
+    <link rel="canonical" href="https://alexsander-ornelas.github.io/portfolio-alexsander/">
+    <link rel="alternate" hreflang="pt-BR" href="https://alexsander-ornelas.github.io/portfolio-alexsander/">
+    <link rel="alternate" hreflang="en" href="https://alexsander-ornelas.github.io/portfolio-alexsander/?lang=en">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Alexsander Ornelas">
+    <meta property="og:title" content="Alexsander Ornelas | Analista de Dados, Engenheiro de Dados e DBA">
+    <meta property="og:description" content="Analista de Dados, Engenheiro de Dados e DBA. Power BI, SQL Server, Microsoft Fabric, Databricks e Python.">
+    <meta property="og:url" content="https://alexsander-ornelas.github.io/portfolio-alexsander/">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:image" content="https://alexsander-ornelas.github.io/portfolio-alexsander/preview.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Alexsander Ornelas: Analista de Dados, Engenheiro de Dados e DBA">
+    <meta name="twitter:card" content="summary_large_image">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,13 +34,14 @@
       rel="stylesheet"
     >
     <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="site-extras.css">
   </head>
 
   <body>
     <header class="topbar">
       <a href="#inicio" class="logo" aria-label="Início">AO<span>.</span></a>
 
-      <nav aria-label="Menu principal">
+      <nav id="main-menu" aria-label="Menu principal">
         <a href="#inicio">INÍCIO</a>
         <a href="#sobre">SOBRE</a>
         <a href="#stack">STACK</a>
@@ -40,6 +58,14 @@
           aria-label="Mudar idioma para inglês"
         >EN</button>
         <a class="nav-cta" href="mailto:ornelasalexsander@gmail.com">CONTATO</a>
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-controls="main-menu"
+          aria-expanded="false"
+        ><i></i><i></i><i></i></button>
       </div>
     </header>
 
@@ -88,7 +114,7 @@
           </div>
 
           <figure class="profile">
-            <img src="alexsander-photo.png" alt="Retrato de Alexsander Ornelas">
+            <img src="alexsander-photo.jpg" alt="Retrato de Alexsander Ornelas">
             <figcaption>
               <b>ALEXSANDER ORNELAS</b>
               <span>Engenheiro de Dados<br>Analista de Dados Pleno<br>DBA Pleno</span>
@@ -383,6 +409,7 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="site-extras.js"></script>
     <script src="hero-typing.js"></script>
   </body>
 </html>

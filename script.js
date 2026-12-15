@@ -1,6 +1,6 @@
 const observer = new IntersectionObserver((entries) => entries.forEach(({ isIntersecting, target }) => { if (isIntersecting) { target.classList.add('visible'); observer.unobserve(target); } }), { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
-document.title = 'Alexsander Ornelas | Analista de Dados';
+document.title = 'Alexsander Ornelas | Analista de Dados, Engenheiro de Dados e DBA';
 const favicon = document.createElement('link');
 favicon.rel = 'icon'; favicon.type = 'image/svg+xml'; favicon.href = 'favicon.svg'; document.head.append(favicon);
 const certificationsStyles = document.createElement('link');
@@ -22,7 +22,7 @@ finalStyles.rel = 'stylesheet'; finalStyles.href = 'final-tweaks.css'; document.
 const correctionStyles = document.createElement('link');
 correctionStyles.rel = 'stylesheet'; correctionStyles.href = 'corrections.css'; document.head.append(correctionStyles);
 const heroPhoto = document.createElement('img');
-heroPhoto.src = 'alexsander-photo.png'; heroPhoto.alt = 'Alexsander Ornelas'; heroPhoto.className = 'hero-portrait'; document.querySelector('.hero').append(heroPhoto);
+heroPhoto.src = 'alexsander-photo.jpg'; heroPhoto.alt = 'Alexsander Ornelas'; heroPhoto.className = 'hero-portrait'; document.querySelector('.hero').append(heroPhoto);
 const i18n = {
   pt: { nav:['INÍCIO','SOBRE','STACK','EXPERIÊNCIA','PORTFÓLIO','CONTATO'], heroKicker:'ANALISTA DE DADOS · ENGENHEIRO DE DADOS · DBA · BUSINESS INTELLIGENCE', typing:'Eu transformo dados em decisões', description:"Bancos de dados, pipelines e dashboards que tornam o negócio mais claro, rápido e estratégico.", solid:'Fale comigo ', outline:'Ver experiências ', scroll:'ROLE PARA EXPLORAR ', about:'Sobre', intro:'Olá, eu sou o Alexsander.', aboutTitle:'Dados são mais valiosos quando viram <em>direção.</em>', aboutText:"Sou Analista de Dados Pleno e Engenheiro de Dados, formado em Ciência da Computação. Com mais de três anos de experiência, atuo de ponta a ponta: administração de bancos SQL Server, pipelines no Microsoft Fabric e Databricks, modelagem e dashboards em Power BI. Transformo perguntas complexas em respostas simples e acionáveis para times financeiro, comercial, educacional, RH e marketing.", stack:'Stack', stackLead:'Tecnologias e ferramentas que domino para construir soluções de ponta a ponta.', exp:'Experiências', expLead:'Uma trajetória técnica, orientada a resolver problemas reais de negócio.', portfolio:'Portfólio', portfolioLead:'Seleção de dashboards e produtos analíticos desenvolvidos em Power BI.', contact:'VAMOS CONVERSAR?', contactTitle:'Seu próximo desafio<br>merece dados <em>melhores.</em>', dashTitle:'Análise Executiva', dashSub:'RESULTADOS · YTD', project:'Dashboard Executivo', projectText:'Indicadores para leitura rápida de performance e resultados.', footer:'© 2026 Alexsander Ornelas', role:'Engenheiro de Dados\nAnalista de Dados Pleno\nDBA Pleno' },
   en: { nav:['HOME','ABOUT','STACK','EXPERIENCE','PORTFOLIO','CONTACT'], heroKicker:'DATA ANALYST · DATA ENGINEER · DBA · BUSINESS INTELLIGENCE', typing:'I turn data into decisions', description:"Databases, pipelines and dashboards that make business clearer, faster and more strategic.", solid:'Talk to me ', outline:'View experience ', scroll:'SCROLL TO EXPLORE ', about:'About', intro:'Hi, I’m Alexsander.', aboutTitle:'Data becomes more valuable when it turns into <em>direction.</em>', aboutText:"I am a mid-level Data Analyst and Data Engineer with a degree in Computer Science. With more than three years of experience, I work end to end: SQL Server database administration, pipelines in Microsoft Fabric and Databricks, data modeling and Power BI dashboards. I turn complex questions into clear, actionable answers for finance, sales, education, HR and marketing teams.", stack:'Stack', stackLead:'Technologies and tools I use to build end-to-end solutions.', exp:'Experience', expLead:'A technical journey focused on solving real business problems.', portfolio:'Portfolio', portfolioLead:'A selection of dashboards and analytical products built in Power BI.', contact:'LET’S TALK?', contactTitle:'Your next challenge<br>deserves <em>better data.</em>', dashTitle:'Executive Analytics', dashSub:'RESULTS · YTD', project:'Executive Dashboard', projectText:'Indicators for a quick read of performance and outcomes.', footer:'© 2026 Alexsander Ornelas', role:'Data Engineer\nMid-level Data Analyst\nMid-level DBA' }
@@ -49,7 +49,7 @@ polishFixStyles.rel = 'stylesheet'; polishFixStyles.href = 'polish-fix.css'; doc
 const finalMotionStyles = document.createElement('link');
 finalMotionStyles.rel = 'stylesheet'; finalMotionStyles.href = 'final-motion.css'; document.head.append(finalMotionStyles);
 const profileImage = document.querySelector('.profile img');
-if (profileImage) profileImage.src = 'alexsander-photo.png';
+if (profileImage) profileImage.src = 'alexsander-photo.jpg';
 const navigation = [...document.querySelectorAll('.topbar nav a')];
 const pageSections = [...document.querySelectorAll('main section[id]')];
 pageSections.forEach(section => section.classList.add('section-motion'));
