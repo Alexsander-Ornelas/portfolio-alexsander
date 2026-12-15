@@ -84,7 +84,7 @@
           <p class="case-question"><b>${label.problem}</b>${text.problem}</p>
           <p><b>${label.solution}</b>${text.solution}</p>
           <div class="case-tags">${text.tags.map((tag) => `<span>${tag}</span>`).join('')}</div>
-          <a class="case-link" href="${project.link}" target="_blank" rel="noreferrer" aria-label="${action}: ${text.title}">${action} ↗</a>
+          <a class="case-link" href="${project.link}" target="_blank" rel="noreferrer" aria-label="${action}: ${text.title}">${action}</a>
         </div>
       </article>`;
     }).join('');
