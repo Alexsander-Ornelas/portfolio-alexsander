@@ -14,3 +14,23 @@ main{overflow-x:clip}
   .menu-open .topbar nav a:last-child{border-bottom:0}
   .menu-open .topbar nav a:after{display:none}
 }
+
+/* Só a seção atual fica destacada no menu */
+.topbar nav a:first-child:not(.active){color:#a7aaa5}
+
+/* GitHub, currículo, formação e privacidade */
+.github-top{font:500 10px 'DM Mono',monospace;letter-spacing:.1em;text-decoration:none;color:var(--text)}
+.github-top:hover,.footer-links a:hover{color:var(--acid)}
+.hero-actions{flex-wrap:wrap;justify-content:center}
+.socials{flex-wrap:wrap}
+.contact .resume-link span{font:inherit}
+footer .footer-links{display:flex;gap:24px}
+footer .footer-links a{color:var(--text);text-decoration:none}
+.privacy{max-width:1180px;margin:0 auto;padding:0 24px 30px;color:#7f857f;font-size:11px;line-height:1.7}
+.education{display:grid;grid-template-columns:185px 1fr;gap:30px;margin:42px 0 0;padding:30px 0;border-block:1px solid var(--line)}
+.education small{font:500 10px 'DM Mono',monospace;letter-spacing:.08em;color:#888e88;text-transform:uppercase}
+.education h3{margin:9px 0 6px;font-size:25px;letter-spacing:-.05em}
+.education p{margin:0;color:var(--dim);font-size:14px}
+@media(max-width:800px){.github-top{display:none}.education{grid-template-columns:1fr;gap:12px}}
+.contact .contact-links a{flex:0 1 200px;min-width:0;gap:7px;padding:0 0 5px}
+@media(max-width:600px){.contact .contact-links a{flex:1 1 100%;margin-top:0}}
