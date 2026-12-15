@@ -2,8 +2,8 @@
 (() => {
   const report = (id) => `https://app.powerbi.com/view?r=${id}`;
   const labels = {
-    pt: { problem: 'Pergunta', solution: 'Solução', open: 'VER DASHBOARD', preview: 'Tela do dashboard' },
-    en: { problem: 'Question', solution: 'Solution', open: 'VIEW DASHBOARD', preview: 'Dashboard screenshot of' }
+    pt: { problem: 'Pergunta', solution: 'Solução', open: 'VER DASHBOARD', code: 'VER NO GITHUB', preview: 'Tela do dashboard' },
+    en: { problem: 'Question', solution: 'Solution', open: 'VIEW DASHBOARD', code: 'VIEW ON GITHUB', preview: 'Dashboard screenshot of' }
   };
   const projects = [
     {
@@ -11,6 +11,24 @@
       link: report('eyJrIjoiNzM5OGIyNGEtYjkzMi00Y2UxLTlhZmYtNzFlOTExNTgwZmM1IiwidCI6ImVhYjdiZThmLTQ5ZDQtNDg5NC04ZmQ0LWM5ZjE0YzM2ZmY5NCJ9'),
       pt: { title: 'Análise de Vendas', problem: 'As vendas estão batendo a meta, e quem está puxando o resultado?', solution: 'Faturamento, margem e volume comparados à meta e ao ano anterior, com ranking de produtos e vendedores. Uma árvore de decomposição abre o resultado por fornecedor, vendedor e grupo de produto.', tags: ['Metas', 'Ano a ano', 'Árvore de decomposição'] },
       en: { title: 'Sales Analysis', problem: 'Are sales hitting the target, and who is driving the result?', solution: 'Revenue, margin and volume compared with targets and the previous year, with product and salesperson rankings. A decomposition tree breaks the result down by supplier, salesperson and product group.', tags: ['Targets', 'Year over year', 'Decomposition tree'] }
+    },
+    {
+      image: 'projetos/pipeline-voos.jpg',
+      kind: 'ENGENHARIA DE DADOS',
+      kindEn: 'DATA ENGINEERING',
+      repository: true,
+      link: 'https://github.com/Alexsander-Ornelas/pipeline-voos-pyspark',
+      pt: { title: 'Pipeline de Voos em PySpark', problem: 'Quais companhias e horários concentram os atrasos nos aeroportos de Nova York?', solution: 'Pipeline em camadas bronze, prata e ouro com 336 mil voos reais, quarentena de linhas inválidas, modelo estrela e reprocessamento por mês. Os testes rodam a cada envio de código.', tags: ['PySpark', 'Modelo estrela', 'Testes de qualidade'] },
+      en: { title: 'Flight Pipeline in PySpark', problem: 'Which airlines and times of day concentrate delays at New York airports?', solution: 'A bronze, silver and gold pipeline with 336 thousand real flights, quarantine for invalid rows, a star schema and monthly reprocessing. Tests run on every code push.', tags: ['PySpark', 'Star schema', 'Quality tests'] }
+    },
+    {
+      image: 'projetos/sqlserver-dba.jpg',
+      kind: 'BANCO DE DADOS',
+      kindEn: 'DATABASE',
+      repository: true,
+      link: 'https://github.com/Alexsander-Ornelas/sqlserver-dba-loja',
+      pt: { title: 'Administração de SQL Server', problem: 'Como deixar consultas lentas rápidas e recuperar o banco após um erro?', solution: 'Banco fictício de uma loja com 500 mil pedidos: procedures, permissões, três casos de tuning medidos antes e depois, e restauração até o instante anterior a um DELETE sem WHERE.', tags: ['T-SQL', 'Tuning', 'Backup e restore'] },
+      en: { title: 'SQL Server Administration', problem: 'How do you speed up slow queries and recover a database after a mistake?', solution: 'A fictional store database with 500 thousand orders: procedures, permissions, three tuning cases measured before and after, and a restore to the moment before a DELETE without WHERE.', tags: ['T-SQL', 'Tuning', 'Backup and restore'] }
     },
     {
       image: 'projetos/financeiro.jpg',
@@ -56,15 +74,17 @@
     const label = labels[language];
     grid.innerHTML = projects.map((project, index) => {
       const text = project[language];
+      const kind = (language === 'en' ? project.kindEn : project.kind) || 'POWER BI';
+      const action = project.repository ? label.code : label.open;
       return `<article class="case">
         <a class="case-image" href="${project.link}" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true"><img src="${project.image}" alt="" width="782" height="440" loading="lazy"></a>
         <div class="case-body">
-          <small>${String(index + 1).padStart(2, '0')} · POWER BI</small>
+          <small>${String(index + 1).padStart(2, '0')} · ${kind}</small>
           <h3>${text.title}</h3>
           <p class="case-question"><b>${label.problem}</b>${text.problem}</p>
           <p><b>${label.solution}</b>${text.solution}</p>
           <div class="case-tags">${text.tags.map((tag) => `<span>${tag}</span>`).join('')}</div>
-          <a class="case-link" href="${project.link}" target="_blank" rel="noreferrer" aria-label="${label.open}: ${text.title}">${label.open} ↗</a>
+          <a class="case-link" href="${project.link}" target="_blank" rel="noreferrer" aria-label="${action}: ${text.title}">${action} ↗</a>
         </div>
       </article>`;
     }).join('');
